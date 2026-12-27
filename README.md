@@ -50,6 +50,10 @@ tableaux. For a PDF, put the file in `files/` and link to it from `notes.html`.
 
 **Add an essay.** The same, with `writings/sample-essay.html` and `writings.html`.
 
+**Publish a note or essay.** Keep the sample files marked `noindex`. When a copy is ready,
+remove its robots meta tag, add a canonical link with its full HTTPS URL, and add that
+URL to `sitemap.xml`. Link it from the corresponding listing page.
+
 **Write mathematics.** Use `$...$` inline and `$$...$$` or `\begin{align}` for displays.
 In HTML, write `&lt;` for a less-than sign (or `\lt` in TeX). On a page with
 mathematics, write `\$` for a dollar sign.
