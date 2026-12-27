@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Counting standard Young tableaux – Teoman Yalcinkaya</title>
+  <meta name="description" content="A sample mathematical note.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/math.js" defer></script>
+</head>
+<body>
+
+<header>
+  <a href="../index.html">Teoman Yalcinkaya</a>
+  <nav aria-label="Main">
+    <a href="../index.html">About</a>
+    <a href="../research.html">Research</a>
+    <a href="../cv.html">CV</a>
+    <a href="../teaching.html">Teaching</a>
+    <a href="../notes.html" aria-current="page">Notes</a>
+    <a href="../writings.html">Writings</a>
+    <a href="../contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+<article>
+    <h1>Counting standard Young tableaux</h1>
+    <p class="byline"><span class="todo">[Month, year]</span></p>
+    <p class="todo">[Sample page. Copy this file to start a new note, then remove this line.]</p>
+
+    <p>Let $\lambda$ be a partition of $n$, drawn as a Young diagram with $\lambda_i$ boxes
+    in row $i$.</p>
+
+    <div class="definition">
+      <p><b>Definition 1.</b> A <i>standard Young tableau</i> of shape $\lambda$ is a filling
+      of the boxes by $1, 2, \dots, n$, each used once, that increases along every row and
+      down every column. Write $f^\lambda$ for the number of them.</p>
+    </div>
+
+    <h2>The hook length formula</h2>
+
+    <p>The <i>hook</i> of a box $u$ is made up of $u$ itself, the boxes to its right, and the
+    boxes below it. Its size is the <i>hook length</i> $h(u)$.</p>
+
+    <div class="theorem">
+      <p><b>Theorem 2</b> (Frame, Robinson, Thrall). For every partition $\lambda$ of $n$,
+      \begin{equation}
+        f^\lambda = \frac{n!}{\prod_{u \in \lambda} h(u)}. \label{hook}
+      \end{equation}</p>
+    </div>
+
+    <p>For $\lambda = (3,2)$ the hook lengths are</p>
+
+    <!-- A tableau is a small table; leave a cell empty to omit its box. -->
+    <table class="tableau">
+      <tr><td>4</td><td>3</td><td>1</td></tr>
+      <tr><td>2</td><td>1</td><td></td></tr>
+    </table>
+
+    <p>so \eqref{hook} gives $f^{(3,2)} = 5!/(4 \cdot 3 \cdot 1 \cdot 2 \cdot 1) = 5$.</p>
+
+    <h2>A sum of squares</h2>
+
+    <div class="theorem">
+      <p><b>Proposition 3.</b> For every $n \geq 0$, $\displaystyle\sum_{\lambda \vdash n} (f^\lambda)^2 = n!$.</p>
+    </div>
+
+    <div class="proof">
+      <p><i>Proof.</i> The irreducible complex representations $S^\lambda$ of the symmetric
+      group $\Sn$ are indexed by the partitions of $n$, and $\dim S^\lambda = f^\lambda$.
+      Since $\CC[\Sn]$ is semisimple, $\CC[\Sn] \cong \bigoplus_{\lambda \vdash n} \End(S^\lambda)$.
+      Comparing dimensions,
+      \begin{align*}
+        n! = \dim \CC[\Sn] &= \sum_{\lambda \vdash n} \dim \End(S^\lambda) \\
+                           &= \sum_{\lambda \vdash n} (f^\lambda)^2.
+      \end{align*}</p>
+      <p>The Robinson–Schensted correspondence gives a bijective proof.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  Set in Old Standard, with mathematics by MathJax.
+</footer>
+
+</body>
+</html>
