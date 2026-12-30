@@ -23,6 +23,7 @@ after saving a file. Press Ctrl-C to stop.
 | List of notes and projects | `notes.html` |
 | List of writings | `writings.html` |
 | Contact | `contact.html` |
+| Support form | `support.html` (messages arrive through [Web3Forms](https://web3forms.com); its `access_key` sets the inbox) |
 | Colours, widths, type | the `:root` block at the top of `css/style.css` |
 | TeX macros | `js/math.js` |
 
